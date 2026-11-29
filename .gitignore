@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+data/raw/
+data/processed/
+*.log
+*.twbr
+interview ques.docx

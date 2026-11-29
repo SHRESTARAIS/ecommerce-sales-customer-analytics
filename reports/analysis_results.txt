@@ -1,0 +1,84 @@
+E-COMMERCE ANALYTICS RESULTS
+=============================================
+
+BUSINESS KPIs
+              Metric       Value
+         Revenue BRL 13221498.11
+    Delivered Orders    96478.00
+    Unique Customers    93358.00
+ Average Order Value      137.04
+  On Time Delivery %       93.23
+Average Review Score        4.16
+
+MONTHLY REVENUE
+order_month   revenue  orders    growth_pct
+    2016-09    134.97       1           NaN
+    2016-10  40325.11     265  2.977709e+04
+    2016-12     10.90       1 -9.997297e+01
+    2017-01 111798.36     750  1.025573e+06
+    2017-02 234223.40    1653  1.095052e+02
+    2017-03 359198.85    2546  5.335737e+01
+    2017-04 340669.68    2303 -5.158471e+00
+    2017-05 489338.25    3546  4.364009e+01
+    2017-06 421923.37    3135 -1.377674e+01
+    2017-07 481604.52    3872  1.414502e+01
+    2017-08 554699.70    4193  1.517743e+01
+    2017-09 607399.67    4150  9.500631e+00
+    2017-10 648247.65    4478  6.725058e+00
+    2017-11 987765.37    7289  5.237469e+01
+    2017-12 726033.19    5513 -2.649740e+01
+    2018-01 924645.00    7069  2.735575e+01
+    2018-02 826437.13    6555 -1.062114e+01
+    2018-03 953356.25    7003  1.535738e+01
+    2018-04 973534.09    6798  2.116506e+00
+    2018-05 977544.69    6749  4.119630e-01
+    2018-06 856077.86    6099 -1.242571e+01
+    2018-07 867953.46    6159  1.387210e+00
+    2018-08 838576.64    6351 -3.384608e+00
+
+TOP 10 PRODUCT CATEGORIES
+product_category
+health_beauty            1233131.72
+watches_gifts            1166176.98
+bed_bath_table           1023434.76
+sports_leisure            954852.55
+computers_accessories     888724.61
+furniture_decor           711927.69
+housewares                615628.69
+cool_stuff                610204.10
+auto                      578966.65
+toys                      471286.48
+
+TOP 10 STATES
+customer_state
+SP    5067633.16
+RJ    1759651.13
+MG    1552481.83
+RS     728897.47
+PR     666063.51
+SC     507012.13
+BA     493584.14
+DF     296498.41
+GO     282836.70
+ES     268643.45
+
+RFM SEGMENTATION
+            Segment  Customers    Revenue  Avg_Spending  Avg_Frequency  Revenue_Share_Pct
+Potential Loyalists      36118 5066986.08        140.29           1.00              38.32
+            At Risk      14705 4058630.76        276.00           1.07              30.70
+    Other Customers      40731 3616239.03         88.78           1.00              27.35
+          Champions        931  305122.29        327.74           2.19               2.31
+    Loyal Customers        873  174519.95        199.91           2.07               1.32
+
+DELIVERY AND REVIEWS
+delivery_status  Reviewed_Orders  Avg_Review  Avg_Delay
+           Late             6381        2.27      10.52
+        On Time            89443        4.29     -13.51
+
+Spearman correlation: -0.1762
+
+Repeat customers: 2801
+Repeat customer percentage: 3.00%
+
+Potential price outliers: 8427
+RFM reference date: 2018-08-30 00:00:00
